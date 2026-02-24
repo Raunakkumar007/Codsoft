@@ -1,0 +1,21 @@
+Student Name: Raunak Kumar
+Total Marks: 255
+Average Percentage: 85.00%
+Grade: A
+Status: PASS
+
+---------------------
+Student Name: Raunak Kumar
+Total Marks: 255
+Average Percentage: 85.00%
+Grade: A
+Status: PASS
+
+---------------------
+Student Name: Raunak Kumar
+Total Marks: 255
+Average Percentage: 85.00%
+Grade: A
+Status: PASS
+
+---------------------
